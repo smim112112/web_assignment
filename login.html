@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <header>
+        <nav>
+          <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Item 1</a></li>
+        <li>
+          <a>Parent</a>
+          <ul class="p-2">
+            <li><a>Submenu 1</a></li>
+            <li><a>Submenu 2</a></li>
+          </ul>
+        </li>
+        <li><a>Item 3</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-2xl text-gray-700 font-bold">Web Engineering</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Contact</a></li>
+      <li>
+        <details>
+          <summary>Tutorials</summary>
+          <ul class="p-2 bg-base-100 w-40 z-1">
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="">JavaScript</a></li>
+          <li><a href="">react</a></li>
+          <li><a href="">Next Js</a></li>
+          <li><a href="">Php</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a>Quiz</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="btn bg-slate-600 text-white">Login</a>
+  </div>
+</div>
+        </nav>
+
+        <section class=" flex justify-center gap-20 list-none bg-gray-600 text-white pt-7 pb-5">
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+          <li><a href="react.html">react</a></li>
+          <li><a href="nextjs.html">Next Js</a></li>
+          <li><a href="php.html">Php</a></li>
+        </section>
+        
+    </header>
+
+
+
+    <main>
+      <div class="w-64 mx-auto mt-30 mb-30">
+        <fieldset class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+  <legend class="fieldset-legend">Login</legend>
+
+  <label class="label">Email</label>
+  <input type="email" class="input" placeholder="Email" />
+
+  <label class="label">Password</label>
+  <input type="password" class="input" placeholder="Password" />
+
+  <button class="btn btn-neutral mt-4">Login</button>
+</fieldset>
+      </div>
+    </main>
+
+
+
+
+     <footer class="bg-black p-15">
+      <div class="flex justify-center items-center gap-30">
+        <div class="text-white">
+        <h1 class="text-2xl font-bold">Top Tutorials</h1>
+        <div class="text-center list-none">
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+          <li><a href="react.html">react</a></li>
+          <li><a href="nextjs.html">Next Js</a></li>
+          <li><a href="php.html">Php</a></li>
+        </div>
+
+      </div>
+      <div>
+        <h1 class="text-yellow-100">Contact</h1>
+      </div>
+
+      </div>
+
+      <div class="mt-10 ">
+
+        <p class="text-white text-center pt-0 px-30">Web Engineering is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using Web engineering, you agree to have read and accepted our terms of use, cookies and privacy policy.
+</p>
+<p class="text-white text-center pt-5 px-30"> Copyright 1999-2026 by Refsnes Data. All Rights Reserved. Web engineering is Powered by WE.CSS.
+</p>
+
+      </div>
+    </footer>
+</body>
+</html>
